@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "BirthdayWish": {
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string", "maxLength": 50 },
+        "message": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "birthday_wishes": {
+      "schema": "BirthdayWish",
+      "read": "allow read",
+      "write": "allow create: if request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 50 && request.resource.data.message is string && request.resource.data.message.size() > 0 && request.resource.data.message.size() <= 300;"
+    }
+  }
+}

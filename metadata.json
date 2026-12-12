@@ -1,0 +1,6 @@
+{
+  "name": "KO JACK - Luxury Christmas Birthday Surprise",
+  "description": "A luxury cinematic Christmas birthday surprise website created for Ko Jack with photos, falling photo snow, Burmese wishes, music, and Firebase guestbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

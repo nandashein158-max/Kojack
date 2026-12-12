@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /birthday_wishes/{wishId} {
+      allow read: if true;
+      allow create: if request.resource.data.name is string 
+                    && request.resource.data.name.size() > 0 
+                    && request.resource.data.name.size() <= 50 
+                    && request.resource.data.message is string 
+                    && request.resource.data.message.size() > 0 
+                    && request.resource.data.message.size() <= 300;
+      allow update, delete: if false;
+    }
+  }
+}
